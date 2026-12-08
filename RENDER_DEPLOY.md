@@ -23,7 +23,7 @@ gunicorn config.wsgi:application
 Configura estas variables en Render. No las subas a GitHub.
 
 ```text
-DATABASE_URL=postgresql://postgres.kpyyclhvvwzntahesjkn:TU_PASSWORD_SUPABASE@aws-1-us-west-2.pooler.supabase.com:5432/postgres
+DATABASE_URL=postgresql://postgres.TU_PROYECTO:TU_PASSWORD_SUPABASE@aws-1-us-west-2.pooler.supabase.com:5432/postgres
 DJANGO_SECRET_KEY=GENERAR_UNA_CLAVE_SEGURA
 DJANGO_DEBUG=False
 DJANGO_ALLOWED_HOSTS=TU_APP.onrender.com
